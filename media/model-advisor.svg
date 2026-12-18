@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400"><rect width="640" height="400" fill="#10111f"/>
+<g font-family="monospace" font-size="15" fill="#a9a8c4">
+<text x="48" y="70">SAME TASK, THREE MODELS</text>
+<text x="48" y="132">model A</text><text x="48" y="212">model B</text><text x="48" y="292">model C</text></g>
+<g font-family="monospace" font-size="12" fill="#7c7b9c"><text x="160" y="104">tokens used</text><text x="420" y="104">output quality</text></g>
+<rect x="160" y="116" width="220" height="22" rx="4" fill="#3a3d66"/><rect x="420" y="116" width="150" height="22" rx="4" fill="#6f5bd8"/>
+<rect x="160" y="196" width="120" height="22" rx="4" fill="#a6a9ff"/><rect x="420" y="196" width="145" height="22" rx="4" fill="#6f5bd8"/>
+<rect x="160" y="276" width="250" height="22" rx="4" fill="#3a3d66"/><rect x="420" y="276" width="175" height="22" rx="4" fill="#e879c9"/>
+<g font-family="monospace" font-size="12"><text x="290" y="212" fill="#a6a9ff">← ~45% fewer tokens</text><text x="420" y="320" fill="#e879c9">more thorough, costs more</text></g>
+<text x="48" y="370" font-family="monospace" font-size="12" fill="#7c7b9c">ILLUSTRATIVE</text></svg>
